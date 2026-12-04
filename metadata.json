@@ -1,0 +1,8 @@
+{
+  "name": "Campus Agent",
+  "description": "Your AI Study Buddy for instant doubt solving, personalized daily exam study plans, and deadline reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
